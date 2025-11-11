@@ -1,0 +1,14 @@
+/Users/anabogdanova/Desktop/CodeYou/studentGrades/bin/Debug/net9.0/studentGrades
+/Users/anabogdanova/Desktop/CodeYou/studentGrades/bin/Debug/net9.0/studentGrades.deps.json
+/Users/anabogdanova/Desktop/CodeYou/studentGrades/bin/Debug/net9.0/studentGrades.runtimeconfig.json
+/Users/anabogdanova/Desktop/CodeYou/studentGrades/bin/Debug/net9.0/studentGrades.dll
+/Users/anabogdanova/Desktop/CodeYou/studentGrades/bin/Debug/net9.0/studentGrades.pdb
+/Users/anabogdanova/Desktop/CodeYou/studentGrades/obj/Debug/net9.0/studentGrades.GeneratedMSBuildEditorConfig.editorconfig
+/Users/anabogdanova/Desktop/CodeYou/studentGrades/obj/Debug/net9.0/studentGrades.AssemblyInfoInputs.cache
+/Users/anabogdanova/Desktop/CodeYou/studentGrades/obj/Debug/net9.0/studentGrades.AssemblyInfo.cs
+/Users/anabogdanova/Desktop/CodeYou/studentGrades/obj/Debug/net9.0/studentGrades.csproj.CoreCompileInputs.cache
+/Users/anabogdanova/Desktop/CodeYou/studentGrades/obj/Debug/net9.0/studentGrades.dll
+/Users/anabogdanova/Desktop/CodeYou/studentGrades/obj/Debug/net9.0/refint/studentGrades.dll
+/Users/anabogdanova/Desktop/CodeYou/studentGrades/obj/Debug/net9.0/studentGrades.pdb
+/Users/anabogdanova/Desktop/CodeYou/studentGrades/obj/Debug/net9.0/studentGrades.genruntimeconfig.cache
+/Users/anabogdanova/Desktop/CodeYou/studentGrades/obj/Debug/net9.0/ref/studentGrades.dll
